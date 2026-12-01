@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+~$*
+.idea/
+.vscode/
+predicted_masks/
+*.pptx
+*.docx
